@@ -1,0 +1,7 @@
+{
+  "说明": [
+    "推送前检查的实现在 agent-kit git-hooks/（写法见那里的 config.mjs），本仓库只写和默认值不同的地方（2026-12-12 从本仓库自己的 scripts/check-rules.mjs 副本迁来，#11）。",
+    "推送前跑 Node 测试和 Python 单元测试，和迁移前的 pre-push 一样；规则检查用默认值（Python 项目里没有它扫的 src、server，自动跳过）。"
+  ],
+  "prePushTests": "node --test tests/*.test.mjs && python3 -B -m unittest discover -s tests"
+}
